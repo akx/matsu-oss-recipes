@@ -47,7 +47,7 @@ Throw the cabbages into the same bowl as the sauce, and mix all together **extre
 
 Next up, jam the finished product into a fermentation vessel. This can be a glass jar with a sealed lid, or anything you find to be fitting.
 
-You want to leave a small airgap into the vessel for fermentation gases to be able to escape, but not too big of a bag for bad bacteria to get it. Alternatively, you can "burp" the container a few times a day.
+You want to leave a small air gap in the vessel for fermentation gases to be able to escape, but not too big of a gap for bad bacteria to get in. Alternatively, you can "burp" the container a few times a day.
 
 Keep the vessels in room temperature for 3-6 days, tasting as you go. After you're happy with the result, move the jars into your fridge. At this point, you can drain the excess liquids from the kimchi if you want, to have a more crunchy, less saucy kimchi.
 
