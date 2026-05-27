@@ -18,7 +18,7 @@ When I don't have those premade sauce packets for them, this is the sauce I end 
 
 ## Putting it together
 
-Cook the noodles, wash them thoroughly (i like less startchy), mix a little sesame oil in them, put aside.
+Cook the noodles, wash them thoroughly (i like less starchy), mix a little sesame oil in them, put aside.
 
 Mix up the sauce, pour onto the noodles and enjoy.
 

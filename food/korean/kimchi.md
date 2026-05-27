@@ -13,15 +13,15 @@ I like to make Mak kimchi (easy kimchi) during workweeks. It's tasty, tangy and 
 - 4 tablespoons of sugar
 - Around 1 dl of fish sauce
 - Quite a lot of gochugaru
-- 1 whole Napa gabbage
+- 1 whole Napa cabbage
 
 ## Preparing
 
 ### Gabbage
 
-For the gabbage, wash it and slice into small pieces thorough. Add to a bowl with heavily salted water. You should salt the water with coarse salt. 
+For the cabbage, wash it and slice into small pieces thoroughly. Add to a bowl with heavily salted water. You should salt the water with coarse salt. 
 
-Grab some gloves. Trust me, you'll want some gloves for kimchi. Stir together the water and salt, and mix everything with the gabbage. Let the gabbage steep around in the heavily salted water for 8 to 16 hours. Until the gabbage's white parts are no longer snapping and breaking when bent.
+Grab some gloves. Trust me, you'll want some gloves for kimchi. Stir together the water and salt, and mix everything with the cabbage. Let the cabbage steep around in the heavily salted water for 8 to 16 hours. Until the cabbage's white parts are no longer snapping and breaking when bent.
 
 ### Sauce
 
@@ -35,15 +35,15 @@ Into the blended vegetables, mix together the rest of the ingredients, meaning:
 - Around 1 dl of fish sauce
 - Quite a lot of gochugaru
 
-The amount of gochugaru will be according to your own taste. I tend to add until the paste is a good bright red color. I suggest you taste as you go. The spicyness will mellow out a little bit after fermentation.
+The amount of gochugaru will be according to your own taste. I tend to add until the paste is a good bright red color. I suggest you taste as you go. The spiciness will mellow out a little bit after fermentation.
 
 After mixing the sauce together, throw it into the fridge.
 
 ## Putting it all together
 
-After your gabbage has turned into this smooth and bendy form, drain away the water and heavily wash the gabbage to get rid of all of the excess salt. Then squeeze the excess moisture from the gabbage.
+After your cabbage has turned into this smooth and bendy form, drain away the water and heavily wash the cabbage to get rid of all of the excess salt. Then squeeze the excess moisture from the cabbage.
 
-Throw the gabbages into the same bowl as the sauce, and mix all together **extremely thoroughly**. You'll want every single piece of gabbage to be coated with the sauce.
+Throw the cabbages into the same bowl as the sauce, and mix all together **extremely thoroughly**. You'll want every single piece of cabbage to be coated with the sauce.
 
 Next up, jam the finished product into a fermentation vessel. This can be a glass jar with a sealed lid, or anything you find to be fitting.
 

@@ -8,7 +8,7 @@ The added ingredients help keep the sushi soft a bit longer and makes it a LOT m
 ## Ingredients
 
 - 4 cups of rice (for me, 4 cups of rice makes around 1340 grams of cooked rice)
-- 2 desiliters of Rice vinegar (or sushi vinegar or whatever they might call it where you are)
+- 2 deciliters of Rice vinegar (or sushi vinegar or whatever they might call it where you are)
 - A generous pinch of salt. I use himalayan rock salt
 - A generous pinch of sugar. I usually just tilt the bag a little over the sauce cup
 - A dash of oil

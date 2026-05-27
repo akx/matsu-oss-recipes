@@ -1,6 +1,6 @@
 # Kimchi pancakes
 
-Kimchi pancackes go with everything.
+Kimchi pancakes go with everything.
 
 - Breakfast
 - Lunch
@@ -43,7 +43,7 @@ And what's a kimchi pancake without a dipping sauce?
 
 ## Putting it together
 
-Cook the pancakes like any other pancake. I like to make big pancackes and split them into 4 parts.
+Cook the pancakes like any other pancake. I like to make big pancakes and split them into 4 parts.
 
 Enjoy by dipping into the sauce, or by pouring the sauce onto the pancakes.
 

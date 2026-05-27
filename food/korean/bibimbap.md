@@ -30,7 +30,7 @@
 
 Bibimbap is a meal that is just a collection of multiple small parts. Combining all of these, and mashing them together will result in a healthy, fresh lunch to take with you to work.
 
-Make the ingedients in order, as they will take different times to finish.
+Make the ingredients in order, as they will take different times to finish.
 
 ### Rice
 
@@ -38,7 +38,7 @@ Just throw your rice into a rice cooker. If you don't have one, you can use a ke
 
 ### Onions
 
-We're going to pickle the onions. Add to a jar, 2 thingly sliced (not diced) red onions, 1.25 dl of apple vinegar or mirin and 1.25 dl of water. Also add 15 grams of sugar and salt each.
+We're going to pickle the onions. Add to a jar, 2 thinly sliced (not diced) red onions, 1.25 dl of apple vinegar or mirin and 1.25 dl of water. Also add 15 grams of sugar and salt each.
 
 Mix together and throw into the fridge in a sealed container. Let it sit there until use.
 
@@ -61,7 +61,7 @@ Mix together in a bowl:
 - 1 teaspoon of sesame seeds
 - Half an onion diced
 
-Mix all together nicely. After the cucumber timer is up, rince thoroughly and get rid of all of the salt and extra moisture from the cucumbers. 
+Mix all together nicely. After the cucumber timer is up, rinse thoroughly and get rid of all of the salt and extra moisture from the cucumbers. 
 
 Mix cucumbers with the kimchi mix. Put in fridge to settle.
 
@@ -69,7 +69,7 @@ Mix cucumbers with the kimchi mix. Put in fridge to settle.
 
 If you are a well managed person, marinate the tofu in your sauce of choice overnight. If not, split tofu into smaller layers and press between table cloths to remove excess moisture.
 
-When preparing, fry the tofu with sesame oil and a sauce of choice. I like to throw together Gochujang, miring and sesame oil for an easy, tasty sauce.
+When preparing, fry the tofu with sesame oil and a sauce of choice. I like to throw together Gochujang, mirin and sesame oil for an easy, tasty sauce.
 
 ### Avocado
 
